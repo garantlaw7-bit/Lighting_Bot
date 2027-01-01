@@ -1,5 +1,10 @@
 {
- "chats": {},
+ "chats": {
+  "9177371458": {
+   "remind": 30,
+   "queue": "5.1"
+  }
+ },
  "days": {
   "2026-12-30": {
    "date": "2026-12-30",
@@ -64,6 +69,6 @@
  },
  "reminded": [],
  "commands_version": 4,
- "offset": 209024318,
+ "offset": 209024322,
  "heartbeat": "2026-W53"
 }
